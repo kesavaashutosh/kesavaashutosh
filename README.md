@@ -41,4 +41,8 @@
 - Strengthening DSA and problem-solving skills.
 
 ## Connect With Me
-- GitHub: [@kesavaashutosh](https://github.com/kesavaashutosh)
+
+- **GitHub:** [Kesava Ashutosh](https://github.com/kesavaashutosh)
+- **LinkedIn:** [LinkedIn Profile](https://www.linkedin.com/in/kesava-ashutosh-60a00b411/)
+- **LeetCode:** [LeetCode Profile](https://leetcode.com/u/ashutosh2505/)
+
